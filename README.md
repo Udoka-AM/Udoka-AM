@@ -12,10 +12,10 @@ Ethereum and its L2s, Tempo, Stellar, Hyperliquid, etc.
 Building now
 - <a href="https://sealforge.udokaam.dev">sealForge</a>: private, verifiable sealed-bid auctions on Zcash. The clearing price is public, the bidders
   aren't. Live on Zcash testnet.
-- <a href="https://corridorfinance.tech">Corridor Finance</a>: stablecoin rails that let apps, agents and merchants move money in and out of local
-  African currencies. Live on Tempo mainnet and Stellar testnet.
 - <a href="https://agentscircle.network">Agent Circle</a>: traders deploy or rent ranked AI agents for financial markets. Currently being built
   Hyperliquid-first.
+- <a href="https://corridorfinance.tech">Corridor Finance</a>: stablecoin rails that let apps, agents and merchants move money in and out of local
+  African currencies. Live on Tempo mainnet and Stellar testnet.
 - <a href="https://udoka-am.github.io/nelo">Nelo</a>: allow businesses take payments on Solana offline. Live on mainnet.
 
 Some History
