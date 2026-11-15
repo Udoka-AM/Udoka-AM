@@ -25,9 +25,6 @@ Some History
 - Regional DevRel at Superteam Nigeria, working with the Solana Foundation: produced a Colosseum winner and
   landed the QuickNode and MagicBlock partnerships. 
 
-Some interests: smart-wallet development · MEV defense · Solana program and smart-contract security · agent
-toolchains · cloud infrastructure
-
 → More at <a href="https://udokaam.dev">udokaam.dev</a>
 
 </pre>
