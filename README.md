@@ -7,9 +7,9 @@
 import { software, blockchain, devrel, cloud } from "udoka";
 
 I build onchain payment infrastructure and the AI agents that run on top of it. 5+ yrs shipping on Solana,
-Ethereum and its L2s, Tempo, Stellar, Hyperliquid, etc
+Ethereum and its L2s, Tempo, Stellar, Hyperliquid, etc.
 
-Building now
+Currently working on;
 - <a href="https://sealforge.udokaam.dev">sealForge</a>: private, verifiable sealed-bid auctions on Zcash. The clearing price is public, the bidders
   aren't. Live on Zcash testnet.
 - <a href="https://agentscircle.network">Agent Circle</a>: traders deploy or rent ranked AI agents for financial markets. Currently being built
