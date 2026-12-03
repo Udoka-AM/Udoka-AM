@@ -18,7 +18,7 @@ Currently working on;
   African currencies. Live on Tempo mainnet and Stellar testnet.
 - <a href="https://udoka-am.github.io/nelo">Nelo</a>: allow businesses take payments on Solana offline. Live on mainnet.
 
-Some History
+Some brief history
 - Led product and design at Zinari Finance (now Yativo) across DeFi, NFTs and payments.
 - Built SprintIQ on a Solana Foundation grant; a Nigerian academic institution later acquired it.
 - Co-founded Seedless Wallet, won the Bags Hackathon and the Umbra Privacy track at Colosseum.
