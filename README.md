@@ -21,7 +21,7 @@ Currently working on;
 Some History
 - Led product and design at Zinari Finance (now Yativo) across DeFi, NFTs and payments.
 - Built SprintIQ on a Solana Foundation grant; a Nigerian academic institution later acquired it.
-- Co-founded Seedless Wallet, which won the Bags Hackathon and the Umbra Privacy track at Colosseum.
+- Co-founded Seedless Wallet, won the Bags Hackathon and the Umbra Privacy track at Colosseum.
 - Regional DevRel at Superteam Nigeria, working with the Solana Foundation: produced a Colosseum winner and
   landed the QuickNode and MagicBlock partnerships. 
 
