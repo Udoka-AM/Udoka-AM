@@ -7,7 +7,7 @@
 import { software, blockchain, devrel, cloud } from "udoka";
 
 I build onchain payment infrastructure and the AI agents that run on top of it. 5+ yrs shipping on Solana,
-Ethereum and its L2s, Tempo, Stellar, Hyperliquid, etc.
+Ethereum and its L2s, Tempo, Stellar, Hyperliquid, etc
 
 Currently working on;
 - <a href="https://sealforge.auction">sealForge</a>: private, verifiable sealed-bid auctions on Zcash testnet. The clearing price is public, the bidders
